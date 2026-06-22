@@ -1,12 +1,12 @@
-# 🚗 CarRental – Full-Stack Car Rental Platform
+# 🚗 DriveEase – Full-Stack Car Rental Platform
 
-Welcome to **CarRental**, a modern full-stack vehicle rental platform that enables users to browse, search, and book rental cars seamlessly. The platform provides an intuitive user experience, secure authentication, booking management, and an admin dashboard for efficient fleet management.
+Welcome to **DriveEase**, a modern full-stack vehicle rental platform that enables users to browse, search, and book rental cars seamlessly. The platform provides an intuitive user experience, secure authentication, booking management, and an admin dashboard for efficient fleet management.
 
 ---
 
 ## 🌟 Product Overview
 
-CarRental simplifies the vehicle rental process by connecting customers with available cars through a responsive and user-friendly platform.
+DriveEase simplifies the vehicle rental process by connecting customers with available cars through a responsive and user-friendly platform.
 
 Users can:
 
@@ -31,7 +31,7 @@ Administrators can:
 
 * Browse available rental vehicles.
 * Filter cars by category, brand, price, and availability.
-* Detailed vehicle information page.
+* View detailed vehicle information.
 
 ### 📅 Online Booking System
 
@@ -100,8 +100,8 @@ Administrators can:
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/CarRental-fullstack.git
-cd CarRental-fullstack
+git clone https://github.com/your-username/driveease.git
+cd driveease
 ```
 
 ### Backend Setup
@@ -144,7 +144,7 @@ http://localhost:5173
 ## 📂 Project Structure
 
 ```text
-CarRental-fullstack/
+driveease/
 ├── client/
 │   ├── src/
 │   ├── components/
@@ -214,4 +214,4 @@ This project is licensed under the MIT License.
 
 ---
 
-Built with ❤️ by Rishi Verma.
+Built with ❤️ by **Rishi Verma**.
